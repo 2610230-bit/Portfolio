@@ -1,0 +1,309 @@
+
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+header {
+    background-color: #172554;
+    padding: 15px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+
+/* =========================
+   HOME SECTION
+========================= */
+
+#home {
+    background: linear-gradient(
+        120deg,
+        #172554,
+        #2563eb
+    );
+
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#home h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+#home p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #38bdf8;
+    color: #102044;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+}
+
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+#about {
+    background-color: white;
+    text-align: center;
+    padding: 60px 10%;
+}
+
+#about h2 {
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+#about p {
+    max-width: 750px;
+    margin: auto;
+}
+
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+
+#projects {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+#projects h2 {
+    color: #172554;
+    margin-bottom: 30px;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+
+    box-shadow: 0 4px 12px
+    rgba(0, 0, 0, 0.10);
+
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-image {
+    background-color: #dbeafe;
+    color: #172554;
+    height: 150px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 35px;
+    font-weight: bold;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.project-card h3 {
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* =========================
+   CONTACT FORM
+========================= */
+
+#contact {
+    background-color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#contact form {
+    max-width: 500px;
+    margin: 25px auto 0;
+    text-align: left;
+}
+
+#contact label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 11px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+
+    font: inherit;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    outline: 2px solid #38bdf8;
+    border-color: #2563eb;
+}
+
+#contact button {
+    margin-top: 15px;
+    padding: 11px 24px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: #2563eb;
+    color: white;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#contact button:hover {
+    background-color: #172554;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+footer a {
+    color: #38bdf8;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+
+    .project-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home {
+        padding: 70px 18px;
+    }
+
+    #home h1 {
+        font-size: 28px;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    #about,
+    #projects,
+    #contact {
+        padding: 40px 18px;
+    }
+
+}
